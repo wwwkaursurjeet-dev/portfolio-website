@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navdeep | Developer</title>
+<link rel="stylesheet" href="style.css">
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2 class="logo">Navdeep Singh</h2>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="menu-toggle">☰</div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero glow-bg">
+  <div class="hero-content">
+    <h1>Hello, I'm <span class="gradient-text">Navdeep</span></h1>
+    <h2 class="typing"></h2>
+    <p>I build modern websites and web applications.</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn">View Projects</a>
+      <a href="#contact" class="btn-outline">Contact Me</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about-container">
+    <div class="about-text">
+      <p>I'm Navdeep, a Full Stack Web Developer who builds modern, fast and responsive websites. I enjoy creating web apps, business websites and user-friendly interfaces.</p>
+      <p>My goal is to help businesses grow online by building beautiful and high-performing websites.</p>
+    </div>
+    <div class="skills">
+      <div class="skill"><span>HTML</span><div class="skill-bar"><div class="skill-level html"></div></div></div>
+      <div class="skill"><span>CSS</span><div class="skill-bar"><div class="skill-level css"></div></div></div>
+      <div class="skill"><span>JavaScript</span><div class="skill-bar"><div class="skill-level js"></div></div></div>
+      <div class="skill"><span>React</span><div class="skill-bar"><div class="skill-level react"></div></div></div>
+      <div class="skill"><span>Node.js</span><div class="skill-bar"><div class="skill-level node"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="tech-stack">
+<h2 class="section-title">Tech Stack</h2>
+<div class="tech-container">
+  <div class="tech-card">HTML</div>
+  <div class="tech-card">CSS</div>
+  <div class="tech-card">JavaScript</div>
+  <div class="tech-card">React</div>
+  <div class="tech-card">Node.js</div>
+  <div class="tech-card">MongoDB</div>
+  <div class="tech-card">Tailwind</div>
+  <div class="tech-card">Git</div>
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="stats">
+<h2 class="section-title">Achievements</h2>
+<div class="stats-container">
+  <div class="stat-box"><h3>10+</h3><p>Projects Built</p></div>
+  <div class="stat-box"><h3>7+</h3><p>Technologies Used</p></div>
+  <div class="stat-box"><h3>100%</h3><p>Responsive Websites</p></div>
+  <div class="stat-box"><h3>Fast</h3><p>Performance Focus</p></div>
+</div>
+</section>
+
+<!-- CHARTS SECTION -->
+<section class="charts">
+<h2 class="section-title">My Development Insights</h2>
+<div class="charts-container">
+  <div class="chart-box">
+    <canvas id="skillsChart"></canvas>
+  </div>
+  <div class="chart-box">
+    <canvas id="projectsChart"></canvas>
+  </div>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+<h2 class="section-title">My Process</h2>
+<div class="process-container">
+  <div class="process-step"><h3>1. Research</h3><p>Understanding client goals and project requirements before starting development.</p></div>
+  <div class="process-step"><h3>2. Design</h3><p>Creating clean UI and user-friendly layouts for the best experience.</p></div>
+  <div class="process-step"><h3>3. Development</h3><p>Building fast, responsive and scalable web applications.</p></div>
+  <div class="process-step"><h3>4. Launch</h3><p>Deploying the website and optimizing performance for users.</p></div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+<h2 class="section-title">My Projects</h2>
+<div class="projects-container">
+  <div class="project-card">
+    <img src="images/project1.jpg" alt="Restaurant Website">
+    <div class="project-info">
+      <h3>Restaurant Website</h3>
+      <p>Modern restaurant website with menu and table booking.</p>
+      <div class="tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    </div>
+  </div>
+  <div class="project-card">
+    <img src="images/project2.jpg" alt="Laundry bussiness">
+    <div class="project-info">
+      <h3>Laundry Bussiness</h3>
+      <p>Full stack e-commerce platform with cart and checkout.</p>
+      <div class="tech"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+    
+    </div>
+  </div>
+  <div class="project-card">
+    <img src="images/project3.jpg" alt="Food UI">
+    <div class="project-info">
+      <h3>Food Ordering UI</h3>
+      <p>Modern food ordering interface inspired by Swiggy.</p>
+      <div class="tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
+    
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+<h2 class="section-title">Contact Me</h2>
+<div class="contact-container">
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <div class="contact-info">
+    <p>Email: navdeep@example.com</p>
+    <p>WhatsApp: +91 XXXXX XXXXX</p>
+    <p>Instagram: @navdeepdev</p>
+  </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+<p>© 2026 Navdeep. All rights reserved.</p>
+</footer>
+
+<!-- SCRIPT -->
+<script src="script.js"></script>
+<script>
+// Remove the one-time flag
+let skillsChart, projectsChart;
+
+// Function to create Skills Chart
+function createSkillsChart() {
+    const ctxSkills = document.getElementById('skillsChart').getContext('2d');
+    if (skillsChart) skillsChart.destroy(); // destroy old chart if exists
+    skillsChart = new Chart(ctxSkills, {
+        type: 'doughnut',
+        data: {
+            labels: ['HTML', 'CSS', 'JavaScript', 'React', 'Node.js'],
+            datasets: [{
+                data: [95, 90, 85, 80, 75],
+                backgroundColor: ['#f16529','#2965f1','#f0db4f','#61dafb','#68a063'],
+                borderWidth: 2,
+                hoverOffset: 20,
+                hoverBorderColor: '#fff',
+                hoverBorderWidth: 3
+            }]
+        },
+        options: {
+            responsive: true,
+            animation: { animateRotate: true, duration: 1500 },
+            plugins: { legend: { position: 'bottom', labels: { color: '#000' } } }
+        }
+    });
+}
+
+// Function to create Projects Chart
+function createProjectsChart() {
+    const ctxProjects = document.getElementById('projectsChart').getContext('2d');
+    if (projectsChart) projectsChart.destroy(); // destroy old chart if exists
+    projectsChart = new Chart(ctxProjects, {
+        type: 'bar',
+        data: {
+            labels: ['Restaurant', 'E-commerce', 'UI/UX', 'Landing Page'],
+            datasets: [{
+                label: 'Projects Completed',
+                data: [3, 5, 2, 4],
+                backgroundColor: ['#FF6384','#36A2EB','#FFCE56','#4BC0C0'],
+                borderRadius: 5,
+                hoverBackgroundColor: ['#FF8AA0','#5AB4FF','#FFE88A','#6CE0E0'],
+                hoverBorderWidth: 3,
+                hoverBorderColor: '#fff'
+            }]
+        },
+        options: {
+            responsive: true,
+            animation: { duration: 1500, easing: 'easeOutBounce' },
+            plugins: { legend: { display: false } },
+            scales: { 
+                y: { beginAtZero: true, ticks: { color: '#000' } },
+                x: { ticks: { color: '#000' } }
+            }
+        }
+    });
+}
+
+// Intersection Observer triggers animation every time charts come into view
+const chartsSection = document.querySelector('.charts');
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            createSkillsChart();
+            createProjectsChart();
+        }
+    });
+}, { threshold: 0.3 });
+
+// Observe the charts section
+observer.observe(chartsSection);
+
+// Optional: Trigger on load if already in view
+window.addEventListener('load', () => {
+    const rect = chartsSection.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+        createSkillsChart();
+        createProjectsChart();
+    }
+});
+</script>
+
+</body>
+</html>
